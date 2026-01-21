@@ -1,0 +1,12 @@
+Langkah langkah menjalankan aplikasi
+
+Akun Admin = Username : admin  Password : admin123
+
+1. Copy paste file db.sql ke query di database masing2
+2. pastikan db portal_tegal_lks sudah terbuat
+3. nyalakan server via terminal di "../AfganEnergioKanahaya_SMKNU1Slawi" dengan perintah 
+   "php -S localhost:8000 -t ."
+4. lalu buka localhost:8000 di web browser
+5. tidak disarankan menggunakan XAMPP karena harus mengubah berbagai konfigurasi base_url yang sudah saya set 
+   ke localhost:8000
+6. gunakan database dengan host 127.0.0.1 (localhost) dengan port 3306, jika tidak, harus mengubah app/core/config.php
